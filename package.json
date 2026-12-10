@@ -78,7 +78,7 @@
 		"@types/sanitize-html": "^2.16.2",
 		"postcss-import": "^16.2.0",
 		"postcss-nesting": "^13.0.2",
-		"wrangler": "^4.171.0"
+		"wrangler": "^4.171.1"
 	},
 	"packageManager": "pnpm@9.14.4"
 }
