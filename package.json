@@ -68,7 +68,7 @@
 	},
 	"devDependencies": {
 		"@astrojs/ts-plugin": "^1.11.1",
-		"@biomejs/biome": "2.6.11",
+		"@biomejs/biome": "2.6.12",
 		"@iconify-json/fa7-brands": "^1.2.4",
 		"@iconify-json/fa7-solid": "^1.2.5",
 		"@rollup/plugin-yaml": "^4.1.2",
