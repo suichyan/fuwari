@@ -58,10 +58,10 @@
 		"remark-github-admonitions-to-directives": "^1.0.5",
 		"remark-math": "^6.0.0",
 		"remark-sectionize": "^2.1.0",
-		"sanitize-html": "^2.18.2",
+		"sanitize-html": "^2.19.0",
 		"sharp": "^0.35.6",
 		"stylus": "^0.64.0",
-		"svelte": "^5.60.2",
+		"svelte": "^5.63.0",
 		"tailwindcss": "^3.4.19",
 		"typescript": "^5.9.3",
 		"unist-util-visit": "^5.2.0"
@@ -78,7 +78,7 @@
 		"@types/sanitize-html": "^2.16.2",
 		"postcss-import": "^16.2.0",
 		"postcss-nesting": "^13.0.2",
-		"wrangler": "^4.173.1"
+		"wrangler": "^4.177.0"
 	},
 	"packageManager": "pnpm@9.14.4"
 }
