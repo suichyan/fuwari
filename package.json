@@ -41,7 +41,7 @@
 		"astro-expressive-code": "^0.44.4",
 		"astro-icon": "^1.2.0",
 		"hastscript": "^9.0.3",
-		"katex": "^0.19.2",
+		"katex": "^0.19.3",
 		"markdown-it": "^14.4.0",
 		"mdast-util-to-string": "^4.0.0",
 		"node-html-parser": "^7.1.0",
